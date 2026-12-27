@@ -25,3 +25,29 @@ cargo build --release
 ```
 
 `downloader.exe` и `plugin.toml` должны лежать в одной папке (или собери zip этой папки).
+
+## VPN
+
+Если YouTube или SoundCloud не отвечают, включите системный VPN. Для режима «по
+программам» добавьте в список:
+`Musicol.exe`, `yt-dlp.exe`, `ffmpeg.exe`, `ffprobe.exe`, `downloader.exe`.
+Если плагин установлен, `yt-dlp.exe` и `ffmpeg.exe` появятся рядом с ним после первой
+загрузки.
+
+## Предупреждение об ИИ
+
+Плагин и его код почти полностью сделаны с помощью искусственного интеллекта.
+Возможны баги и странности — используйте с осторожностью и делайте резервные копии.
+О проблемах пишите в Issues или на **botftthree@gmail.com** с темой **Musicol**.
+
+## Поддержать проект
+
+- DonationAlerts: https://www.donationalerts.com/r/8flopic_topic8
+- DonateX: https://donatex.gg/donate/ZimerRU
+
+Криптовалюта:
+
+- **TRON (TRC20):** `TKPmpnkdTdsBP6DDTVpnPNa7zYVkuXve1o`
+- **GRAM (TONCOIN):** `UQAjYtMlg6jd9BkPUeZTaXmdiT-5Vcm8RDCk3VrdIAgNE_-Y`
+- **BITCOIN (BTC):** `bc1qehhmvv85sk4y0zhppujrr4hjadrvs0k06cumqt`
+- **ETHEREUM (ETH):** `0xEa8bF28178FF9D5e0a1AF86f5544CC6829ad9171`
